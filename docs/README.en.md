@@ -202,8 +202,7 @@ Thank you to the original author, code contributors, and everyone who provided r
   </tr>
   <tr>
     <td align="center" width="120"><a href="https://github.com/YifanHere"><img src="https://avatars.githubusercontent.com/u/62582492?s=112" width="56" height="56" alt="YifanHere" /><br /><sub>YifanHere</sub></a></td>
-  </tr>
-  <tr>
+    <td align="center" width="120"><a href="https://github.com/Yun-369"><img src="https://avatars.githubusercontent.com/u/269345248?s=112" width="56" height="56" alt="Yun-369" /><br /><sub>Yun-369</sub></a></td>
     <td align="center" width="120"><a href="https://github.com/ZhizhenS"><img src="https://avatars.githubusercontent.com/u/290656878?s=112" width="56" height="56" alt="ZhizhenS" /><br /><sub>ZhizhenS</sub></a></td>
   </tr>
 </table>
